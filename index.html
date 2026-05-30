@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>字数侦探</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.iconify.design/3/iconify.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <section class="intro-panel">
+      <div class="badge">简单、干净、速度快</div>
+      <h1>我要知道这段文字有多长</h1>
+      <p>贴文字进来，马上给你：字符、词数、句子和段落统计。</p>
+      <div class="stats-quick">
+        <article>
+          <span class="iconify" data-icon="mdi:cursor-text" data-inline="false"></span>
+          <div>
+            <strong id="quick-chars">0</strong>
+            <small>字符</small>
+          </div>
+        </article>
+        <article>
+          <span class="iconify" data-icon="mdi:format-list-bulleted" data-inline="false"></span>
+          <div>
+            <strong id="quick-words">0</strong>
+            <small>词</small>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="workspace-panel">
+      <div class="panel card-left">
+        <div class="panel-header">
+          <span class="iconify" data-icon="mdi:book-open-page-variant" data-inline="false"></span>
+          <div>
+            <h2>文字输入区</h2>
+            <p>这里支持复制、粘贴、随便写。</p>
+          </div>
+        </div>
+        <textarea id="text-input" placeholder="把你的文本放这儿..."></textarea>
+        <div class="panel-footer">
+          <button id="reset-btn">清空文本</button>
+          <button id="sample-btn">试试演示文本</button>
+        </div>
+      </div>
+
+      <aside class="panel card-right">
+        <h2>统计结果</h2>
+        <ul class="count-list">
+          <li>
+            <strong id="count-chars">0</strong>
+            <span>字符</span>
+          </li>
+          <li>
+            <strong id="count-words">0</strong>
+            <span>词</span>
+          </li>
+          <li>
+            <strong id="count-sentences">0</strong>
+            <span>句子</span>
+          </li>
+          <li>
+            <strong id="count-paragraphs">0</strong>
+            <span>段落</span>
+          </li>
+        </ul>
+        <div class="notice">
+          <span class="iconify" data-icon="mdi:information-outline" data-inline="false"></span>
+          <p>换行自动算段落，标点分割才算新句。</p>
+        </div>
+      </aside>
+    </section>
+  </div>
+</body>
+</html>
